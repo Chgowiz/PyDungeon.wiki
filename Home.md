@@ -8,4 +8,4 @@ CBM PET DUNGEON
 ![](https://pbs.twimg.com/media/EZUIm_7WAAA0QpL?format=png&name=200x200)
 
 PyDungeon (dungeon memory map dump)
-![](https://pbs.twimg.com/media/EZUIcPkWoAMG0nK?format=png&name=200x200)
+![](https://pbs.twimg.com/media/EZUIcPkWoAMG0nK?format=png&name=900x900)
